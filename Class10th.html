@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 10 | GAU STUDY AI</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7f4;color:#24352b}
+header{background:#176b45;color:white;padding:22px;text-align:center}
+main{max-width:900px;margin:auto;padding:20px}
+.subject{background:white;padding:18px;margin:14px 0;border-radius:12px;box-shadow:0 2px 8px #0001}
+h2{color:#176b45}
+button{background:#176b45;color:white;border:0;padding:10px 16px;border-radius:7px;cursor:pointer}
+a{color:#176b45}
+#quiz{background:#e5f3e9;padding:18px;border-radius:12px;margin-top:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌱 GAU STUDY AI</h1>
+<p>Class 10 • UP Board Study Portal</p>
+</header>
+
+<main>
+<p><a href="index.html">← Home पर वापस जाएँ</a></p>
+<h2>कक्षा 10 के विषय</h2>
+<p>अपना विषय चुनें और पढ़ाई शुरू करें।</p>
+
+<div class="subject">
+<h3>📘 हिंदी</h3>
+<p>Chapter-wise Notes और प्रश्न-उत्तर जल्द जोड़े जाएँगे।</p>
+</div>
+
+<div class="subject">
+<h3>📗 English</h3>
+<p>Chapter-wise Notes, Grammar और प्रश्न-उत्तर जल्द जोड़े जाएँगे।</p>
+</div>
+
+<div class="subject">
+<h3>📐 गणित (Mathematics)</h3>
+<p>सूत्र, उदाहरण और अभ्यास प्रश्न जल्द जोड़े जाएँगे।</p>
+</div>
+
+<div class="subject">
+<h3>🔬 विज्ञान (Science)</h3>
+<p>भौतिक विज्ञान, रसायन विज्ञान और जीव विज्ञान के Notes जल्द जोड़े जाएँगे।</p>
+</div>
+
+<div class="subject">
+<h3>🌍 सामाजिक विज्ञान (Social Science)</h3>
+<p>इतिहास, भूगोल, नागरिक शास्त्र और अर्थशास्त्र के Notes जल्द जोड़े जाएँगे।</p>
+</div>
+
+<div class="subject">
+<h3>📙 संस्कृत</h3>
+<p>पाठ और अभ्यास सामग्री जल्द जोड़ी जाएगी।</p>
+</div>
+
+<div id="quiz">
+<h2>📝 छोटा अभ्यास टेस्ट</h2>
+<p id="question">भारत की राजधानी क्या है?</p>
+<button onclick="answer('Delhi')">दिल्ली</button>
+<button onclick="answer('Mumbai')">मुंबई</button>
+<button onclick="answer('Kolkata')">कोलकाता</button>
+<p id="result"></p>
+</div>
+</main>
+
+<script>
+function answer(choice){
+  document.getElementById("result").textContent =
+  choice === "Delhi" ? "सही जवाब! 🎉" : "फिर कोशिश करो। सही जवाब दिल्ली है।";
+}
+</script>
+</body>
+</html>
